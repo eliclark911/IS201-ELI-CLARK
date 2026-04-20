@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume – Eli</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --text-dark: #1a1a2e;
+      --text-mid: #4a4a6a;
+      --text-light: #7a7a9a;
+      --accent: #2b5be0;
+      --border: #e0e0ee;
+      --bg: #ffffff;
+    }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--text-dark);
+      background: var(--bg);
+      padding: 0 1rem;
+    }
+
+    /* ── Container matching Bootstrap-style site ── */
+    .resume-container {
+      max-width: 780px;
+      margin: 3rem auto 5rem;
+    }
+
+    /* ── Page header ── */
+    .resume-header {
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 2px solid var(--text-dark);
+    }
+
+    .resume-header h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .resume-header .tagline {
+      font-size: 1rem;
+      color: var(--text-mid);
+      margin-top: 0.4rem;
+      font-style: italic;
+    }
+
+    /* ── Section headings ── */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    section h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.4rem;
+    }
+
+    /* ── Entry blocks ── */
+    .entry {
+      margin-bottom: 1.6rem;
+      padding-bottom: 1.6rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .entry:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .entry-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .entry-date {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      white-space: nowrap;
+      padding-top: 0.25rem;
+    }
+
+    .entry-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-mid);
+      font-style: italic;
+      margin-bottom: 0.5rem;
+    }
+
+    .entry ul {
+      padding-left: 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    .entry ul li {
+      margin-bottom: 0.35rem;
+      color: var(--text-mid);
+      font-size: 0.97rem;
+    }
+
+    /* ── Skills grid ── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .skill-chip {
+      background: #f4f4fb;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.55rem 0.85rem;
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      line-height: 1.4;
+    }
+
+    .skill-chip strong {
+      display: block;
+      font-weight: 600;
+      color: var(--text-dark);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.15rem;
+    }
+
+    /* ── Posted-by style meta (matching screenshot) ── */
+    .meta {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin-top: 0.25rem;
+    }
+
+    .meta strong {
+      color: var(--text-mid);
+      font-weight: 600;
+    }
+
+    @media (max-width: 580px) {
+      .resume-header h1 { font-size: 2rem; }
+      .entry-header { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<div class="resume-container">
+
+  <!-- Header -->
+  <div class="resume-header">
+    <h1>Eli [Last Name]</h1>
+    <p class="tagline">BYU Student · Business Management &amp; Entrepreneurship · Provo, UT</p>
+  </div>
+
+  <!-- Education -->
+  <section>
+    <h2>Education</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Brigham Young University</span>
+        <span class="entry-date">Aug 2025 – Expected 2029</span>
+      </div>
+      <p class="entry-subtitle">Bachelor of Business: Business Management / Entrepreneurship · Provo, UT</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Mountain Crest High School</span>
+        <span class="entry-date">May 2023</span>
+      </div>
+      <p class="entry-subtitle">High School Diploma · Hyrum, UT</p>
+      <ul>
+        <li>GPA 4.0</li>
+        <li>Honor Society, Valedictorian, CCE Award</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Professional Experience -->
+  <section>
+    <h2>Professional Experience</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Cache Valley Turf</span>
+        <span class="entry-date">May 2015 – July 2023</span>
+      </div>
+      <p class="entry-subtitle">Job Lead / Executive Farmhand · Wellsville, UT</p>
+      <ul>
+        <li>Led operations as Water Manager, coordinating rotation of 5 water lines for efficient irrigation.</li>
+        <li>Supervised and performed sod stacking and shipment, optimizing order fulfillment processes.</li>
+        <li>Operated heavy machinery (tractors, forklifts) for logistics, crop maintenance, and production.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">RVLock</span>
+        <span class="entry-date">June 2023</span>
+      </div>
+      <p class="entry-subtitle">Packager · College Ward, UT</p>
+      <ul>
+        <li>Fulfilled and packed large-scale product orders daily on an assembly line, demonstrating attention to detail and efficiency.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Volunteer Experience -->
+  <section>
+    <h2>Volunteer Experience</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">The Church of Jesus Christ of Latter-day Saints</span>
+        <span class="entry-date">July 2023 – July 2025</span>
+      </div>
+      <p class="entry-subtitle">Missionary · Apia, Samoa</p>
+      <ul>
+        <li>Developed cross-cultural leadership, teaching, and public speaking skills.</li>
+        <li>Provided community service and volunteer support, fostering teamwork and empathy.</li>
+        <li>Became fluent in Samoan through full immersion and daily communication.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills &amp; Achievements</h2>
+    <div class="skills-grid">
+      <div class="skill-chip"><strong>Language</strong>Fluent in Samoan</div>
+      <div class="skill-chip"><strong>Academics</strong>Valedictorian · Academic All-State · Opportunity &amp; Honor Scholar</div>
+      <div class="skill-chip"><strong>Certifications</strong>Farm Heavy Equipment Operator Certified</div>
+      <div class="skill-chip"><strong>Trades</strong>Basic mechanics, welding &amp; livestock management</div>
+      <div class="skill-chip"><strong>Athletics</strong>Soccer (15+ yrs, Team Captain)</div>
+      <div class="skill-chip"><strong>Outdoors</strong>Mountain biking · Skiing · Dirt bikes &amp; motor recreation</div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
